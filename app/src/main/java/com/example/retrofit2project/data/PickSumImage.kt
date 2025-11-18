@@ -1,4 +1,4 @@
-package com.example.retrofit2project
+package com.example.retrofit2project.data
 
 data class PicsumImage(
     val id: String,
